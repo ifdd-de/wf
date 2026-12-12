@@ -2,6 +2,12 @@
 
 The version scheme follows the other IFDD templates: `YY.MM.N`.
 
+## [26.12.11] - 2026-12-11
+
+- Version aligned across all ifdd-de repositories (26.12.11).
+- Kestra v2.0.15 (before v2.0.12; the LTS line 2.0, not 2.1), Docker-in-Docker
+  29.10.2 (before 29.10.0).
+
 ## [26.11.11] - 2026-11-24
 
 - Version aligned across all ifdd-de repositories (26.11.11).
