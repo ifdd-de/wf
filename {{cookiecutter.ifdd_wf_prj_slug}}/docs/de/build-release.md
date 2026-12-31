@@ -40,7 +40,7 @@ Python-Pakete für Notebooks: siehe die Kommentare in
 ## Versionen
 
 Die Image-Tags sind Template-Variablen (siehe {ref}`ifdd-instances-wf`). Die
-Kestra-Version ist die 2.0-Linie (`{{ cookiecutter.ifdd_wf_kestra_image }}`);
+Kestra-Version ist die 2.1-Linie (`{{ cookiecutter.ifdd_wf_kestra_image }}`);
 das Template wurde mit dem Release-Binary von Kestra 2.0.4 geprüft.
 
 ## Tests

@@ -1,7 +1,7 @@
 # ifdd-de/wf
 
 cookiecutter/cruft template for workflow orchestration with
-[Kestra](https://kestra.io) (open-source edition, 2.0 LTS) behind the IFDD
+[Kestra](https://kestra.io) (open-source edition, 2.1) behind the IFDD
 proxy (`ifdd-de/proxy`). The generated instance runs Kestra with PostgreSQL,
 starts task containers in a Docker-in-Docker daemon (or on the host socket),
 runs Jupyter notebooks with papermill in a local runner image, and keeps
@@ -31,7 +31,7 @@ generated secrets and the certificates out of every later `cruft update`.
 | `ifdd_wf_entrypoint` | `websecure` | Traefik entry point of the routers |
 | `ifdd_wf_dev_port` | `8095` | loopback port of the development compose file |
 | `ifdd_wf_admin_email` | `admin@example.org` | user name of Kestra's basic authentication (Kestra requires an email address) |
-| `ifdd_wf_kestra_image` | `kestra/kestra:v2.0.15` | upstream image (full image, with all plugins; the image built from it was 9.2 GB on disk, see "Disk space") |
+| `ifdd_wf_kestra_image` | `kestra/kestra:v2.1.3` | upstream image (full image, with all plugins; the image built from it was 9.2 GB on disk, see "Disk space") |
 | `ifdd_wf_postgres_image` | `postgres:18` | database image |
 | `ifdd_wf_docker_mode` | `dind` | `dind`: own privileged Docker daemon, socket shared by volume, no TCP; `socket`: host's `/var/run/docker.sock` |
 | `ifdd_wf_dind_image` | `docker:29.10.2-dind` | DinD image |
