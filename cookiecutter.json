@@ -5,7 +5,7 @@
   "ifdd_wf_entrypoint": "websecure",
   "ifdd_wf_dev_port": "8095",
   "ifdd_wf_admin_email": "admin@example.org",
-  "ifdd_wf_kestra_image": "kestra/kestra:v2.0.15",
+  "ifdd_wf_kestra_image": "kestra/kestra:v2.1.3",
   "ifdd_wf_postgres_image": "postgres:18",
   "ifdd_wf_docker_mode": [
     "dind",

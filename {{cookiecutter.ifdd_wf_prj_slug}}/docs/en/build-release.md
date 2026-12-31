@@ -39,7 +39,7 @@ To add Python packages to notebooks, see the comments in
 ## Versions
 
 The image tags are template variables (see {ref}`ifdd-instances-wf`). The
-Kestra version is the 2.0 line (`{{ cookiecutter.ifdd_wf_kestra_image }}`);
+Kestra version is the 2.1 line (`{{ cookiecutter.ifdd_wf_kestra_image }}`);
 the template was checked with the Kestra 2.0.4 release binary.
 
 ## Tests

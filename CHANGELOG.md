@@ -4,6 +4,19 @@ The version scheme follows the other IFDD templates: `YY.MM.XY`, X is the
 variant (0 development/demo, 1 first production variant, …), Y the attempt;
 releases before 26.11.11 followed `YY.MM.N`.
 
+## [26.12.14] - 2026-12-31
+
+- Version aligned across all ifdd-de repositories (26.12.14).
+- CI: apt no longer reads the Microsoft packages of the runner image, which
+  sometimes answer 403; downloads are tried again.
+- Kestra v2.1.3 (before v2.0.15), the first version of the line 2.1 here; it
+  closes CVE-2026-73246 among others. Own flows: read the migration guide of
+  Kestra for 2.1 first (output types, webhooks without `wait`, namespaces with
+  an empty part, reserved variable names). Dump the database before the update.
+  Checked with the release programs, without Docker: 2.1.3 takes over a small
+  database of 2.0.15 (one flow, two executions) and runs the flow.
+- pandas 3.1.2 and SQLAlchemy 2.1.10 in the Kestra and runner images.
+
 ## [26.12.13] - 2026-12-31
 
 - Version aligned across all ifdd-de repositories (26.12.13).
